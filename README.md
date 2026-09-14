@@ -71,7 +71,7 @@ Both standards are necessary. A system can perform to specification under normal
 | Independent Witness | A third party with no commercial stake in the outcome who observes and signs the performance measurement in real time. See PP-SPEC-005. |
 | Performance Record | The complete, hash-chained record of a ProofPerf™ pipeline: Pre-Specification Commitment, Measurement Window data, Independent Witness signature, Analysis verdict, and Sealed record. |
 | SLA | Service Level Agreement. A contractual commitment by an AI vendor to meet defined performance specifications. ProofPerf™ provides the cryptographic verification layer for SLA compliance claims. |
-| ProofStamp™ | The HACKERverse® certification mark issued upon successful completion of a Proof Protocol™ pipeline, including ProofPerf™ pipelines. See PP-SPEC-009. |
+| ProofStamp™ | A certification mark of Nebulonium, Inc. (d/b/a HACKERverse®), issued upon successful completion of a Proof Protocol™ pipeline, including ProofPerf™ pipelines. See PP-SPEC-009. |
 | ProofRegister™ | The HACKERverse® public registry of sealed Proof Protocol™ records. Contains only cryptographic hash values. Publicly queryable for independent verification. See PP-SPEC-004. |
 | ProofVault™ | The HACKERverse® private, offline storage of corroborating evidence for each ProofPerf™ tier. Produced on demand for audit, litigation, or regulatory review. |
 | Proof Protocol™ | The five-tier corroboration protocol: Activated → Committed → Witnessed → Analyzed → Sealed. The underlying mechanism for both PES and ProofPerf™. See PP-SPEC-001. |
@@ -178,11 +178,11 @@ Industry benchmarks (MLPerf, HELM, and similar frameworks) measure performance u
 
 This specification is published under CC BY 4.0. Any party may implement, reference, or build upon it without restriction, provided attribution is given to Craig Ellrod / Nebulonium, Inc..
 
-Certification against this standard - the right to carry the ProofStamp™ mark - is a separate function retained by HACKERverse® as the independent test lab. The standard is open. The stamp is not.
+Certification against this standard - the right to carry the ProofStamp™ mark - is a separate function retained by Nebulonium, Inc. (d/b/a HACKERverse®) as the independent test lab. The standard is open. The stamp is not.
 
 ### 5.2 ProofStamp™
 
-ProofStamp™ is the HACKERverse® certification mark issued upon successful completion of a Proof Protocol™ pipeline, including ProofPerf™ pipelines. A ProofStamp™ on a performance claim means the claim was pre-specified before measurement, independently witnessed, independently analyzed, and sealed in ProofRegister™.
+ProofStamp™ is a certification mark of Nebulonium, Inc. (d/b/a HACKERverse®), issued upon successful completion of a Proof Protocol™ pipeline, including ProofPerf™ pipelines. A ProofStamp™ on a performance claim means the claim was pre-specified before measurement, independently witnessed, independently analyzed, and sealed in ProofRegister™.
 
 ### 5.3 ProofRegister™
 
