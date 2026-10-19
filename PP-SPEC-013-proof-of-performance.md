@@ -5,7 +5,7 @@
 **Document ID:** PP-SPEC-013  
 **Version:** 1.0  
 **Status:** Published  
-**License:** CC BY 4.0  
+**License:** Apache License 2.0  
 **Maintained by:** Proof Economy™ Standards Alliance (PESA)  
 **Repository:** https://github.com/proofprotocol  
 **Published:** 2026-07-14  
@@ -176,7 +176,7 @@ Industry benchmarks (MLPerf, HELM, and similar frameworks) measure performance u
 
 ### 5.1 Standard vs. Certification
 
-This specification is published under CC BY 4.0. Any party may implement, reference, or build upon it without restriction, provided attribution is given to Craig Ellrod.
+This specification is published under Apache License 2.0. Any party may implement, reference, or build upon it without restriction, provided attribution is given to Craig Ellrod.
 
 Certification against this standard - the right to carry the ProofStamp™ mark - is a separate function retained by Craig Ellrod as the independent test lab. The standard is open. The stamp is not.
 
@@ -233,5 +233,5 @@ Castle Rock, Colorado
 
 ---
 
-*CC BY 4.0 - Attribution to Craig Ellrod required.*  
+*Apache License 2.0 - Attribution to Craig Ellrod required.*  
 *Proof Economy™ Standards Alliance (PESA) - proofprotocol.io*
