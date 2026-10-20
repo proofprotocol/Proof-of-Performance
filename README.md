@@ -1,4 +1,4 @@
-> **Zenodo DOI:** [10.5281/zenodo.21379780](https://doi.org/10.5281/zenodo.21379780) — Published 2026-07-15
+> **Zenodo DOI:** [10.5281/zenodo.21379780](https://doi.org/10.5281/zenodo.21379780) - Published 2026-07-15
 
 # Proof of Performance Specification
 
@@ -215,11 +215,12 @@ Craig Ellrod has been proving system and device performance under defined test c
 
 | Date | Event |
 |------|-------|
-| 2004 | Craig Ellrod develops SUT/DUT test methodology, documented in Technical Marketing |
+| 2004 | Craig Ellrod develops SUT/DUT test methodology, later documented in Technical Marketing (2008) |
 | 2004–2025 | System and device performance testing across Cisco, Armor Defense, JupiterOne, and Cequence Security |
-| May 2025 | Craig Ellrod formalizes the Proof Economy™ category. Proof Protocol™ named and architected. PES and ProofPerf™ emerge as companion standards. |
+| 2022 to 2023 | Control-present versus control-absent testing committed on 18 January 2022 (surfd4wg/kali, now public), and live red-team evaluations of vendor products replacing scripted demos at the World Hacker Games (2023). Dated evidence: https://github.com/proofprotocol/PROOF-OF-EFFICACY-LINEAGE-PUBLIC |
+| 18 and 25 September 2025 | Craig Ellrod first publishes the CAE and Proof Economy™ categories, captured by the Internet Archive on 6 October 2025. Proof Protocol™, PES and ProofPerf™ follow as companion standards. |
 | Feb 28, 2026 | Earliest provisional patent application filed (HV-PROV-001). Six total provisionals (HV-PROV-001 through HV-PROV-006). Conversion deadlines February–March 2027. |
-| March 24, 2026 | Gartner releases Adversarial Exposure Validation (AEV) category - ten months after Proof Economy™ coinage |
+| March 24, 2026 | Gartner releases Adversarial Exposure Validation (AEV) category - about six months after the Proof Economy™ was first published |
 | May 26, 2026 | Craig Ellrod's solution registered in DoD CDAO Tradewinds at TRL 7, awardable |
 | July 14, 2026 | This specification published as PP-SPEC-013 |
 
