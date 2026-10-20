@@ -72,8 +72,8 @@ Both standards are necessary. A system can perform to specification under normal
 | Performance Record | The complete, hash-chained record of a ProofPerf™ pipeline: Pre-Specification Commitment, Measurement Window data, Independent Witness signature, Analysis verdict, and Sealed record. |
 | SLA | Service Level Agreement. A contractual commitment by an AI vendor to meet defined performance specifications. ProofPerf™ provides the cryptographic verification layer for SLA compliance claims. |
 | ProofStamp™ | A certification mark of Craig Thomas Ellrod, issued upon successful completion of a Proof Protocol™ pipeline, including ProofPerf™ pipelines. See PP-SPEC-009. |
-| ProofRegister™ | The Craig Ellrod public registry of sealed Proof Protocol™ records. Contains only cryptographic hash values. Publicly queryable for independent verification. See PP-SPEC-004. |
-| ProofVault™ | The Craig Ellrod private, offline storage of corroborating evidence for each ProofPerf™ tier. Produced on demand for audit, litigation, or regulatory review. |
+| ProofRegister™ | The public registry of sealed Proof Protocol™ records. Contains only cryptographic hash values. Publicly queryable for independent verification. See PP-SPEC-004. |
+| ProofVault™ | The private, offline storage of corroborating evidence for each ProofPerf™ tier. Produced on demand for audit, litigation, or regulatory review. |
 | Proof Protocol™ | The five-tier corroboration protocol: Activated → Committed → Witnessed → Analyzed → Sealed. The underlying mechanism for both PES and ProofPerf™. See PP-SPEC-001. |
 
 ---
@@ -176,7 +176,7 @@ Industry benchmarks (MLPerf, HELM, and similar frameworks) measure performance u
 
 ### 5.1 Standard vs. Certification
 
-This specification is published under Apache License 2.0. Any party may implement, reference, or build upon it without restriction, provided attribution is given to Craig Ellrod.
+This specification is published under Apache License 2.0. Any party may implement, reference, or build upon it without restriction, provided attribution is given to Craig Thomas Ellrod.
 
 Certification against this standard - the right to carry the ProofStamp™ mark - is a separate function retained by Craig Thomas Ellrod as the independent test lab. The standard is open. The stamp is not.
 
@@ -227,11 +227,11 @@ Craig Ellrod has been proving system and device performance under defined test c
 
 ## 8. Authors
 
-Craig Ellrod  
+Craig Thomas Ellrod  
 Castle Rock, Colorado  
 2026-07-14
 
 ---
 
-*Apache License 2.0 - Attribution to Craig Ellrod required.*  
+*Apache License 2.0 - Attribution to Craig Thomas Ellrod required.*  
 *Proof Economy™ Standards Alliance (PESA) - proofprotocol.io*
