@@ -6,7 +6,7 @@
 **Version:** 1.0  
 **Status:** Published  
 **License:** Apache License 2.0  
-**Maintained by:** Proof Economy™ Standards Alliance (PESA)  
+**Maintained by:** Craig Thomas Ellrod  
 **Repository:** https://github.com/proofprotocol  
 **Published:** 2026-07-14  
 **Companion standard to:** PP-SPEC-006 (Proof of Efficacy Score)
@@ -196,7 +196,7 @@ ProofVault™ is the private, offline storage of corroborating evidence for each
 
 ## 6. Governance
 
-PESA invites comment and participation from:
+Craig Thomas Ellrod invites comment and participation from:
 
 - Enterprise AI buyers, procurement teams, and legal counsel managing SLA contracts
 - AI vendors making performance claims to enterprise buyers or regulators
@@ -235,4 +235,4 @@ Castle Rock, Colorado
 ---
 
 *Apache License 2.0 - Attribution to Craig Thomas Ellrod required.*  
-*Proof Economy™ Standards Alliance (PESA) - proofprotocol.io*
+*Craig Thomas Ellrod - proofprotocol.io*
