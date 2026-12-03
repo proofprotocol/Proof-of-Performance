@@ -5,7 +5,7 @@
 **Document ID:** PP-SPEC-013  
 **Version:** 1.0  
 **Status:** Published  
-**License:** Apache License 2.0  
+**License:** CC BY 4.0 (earlier releases Apache License 2.0)  
 **Maintained by:** Craig Thomas Ellrod  
 **Repository:** https://github.com/proofprotocol  
 **Published:** 2026-07-14  
@@ -176,7 +176,7 @@ Industry benchmarks (MLPerf, HELM, and similar frameworks) measure performance u
 
 ### 5.1 Standard vs. Certification
 
-This specification is published under Apache License 2.0. Any party may implement, reference, or build upon it without restriction, provided attribution is given to Craig Thomas Ellrod.
+This specification is published under CC BY 4.0 (earlier releases Apache License 2.0). Any party may implement, reference, or build upon it without restriction, provided attribution is given to Craig Thomas Ellrod.
 
 Certification against this standard - the right to carry the ProofStamp™ mark - is a separate function retained by Craig Thomas Ellrod as the independent test lab. The standard is open. The stamp is not.
 
@@ -234,5 +234,5 @@ Castle Rock, Colorado
 
 ---
 
-*Apache License 2.0 - Attribution to Craig Thomas Ellrod required.*  
+*CC BY 4.0 - Attribution to Craig Thomas Ellrod required.*  
 *Craig Thomas Ellrod - proofprotocol.io*
